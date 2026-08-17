@@ -27,6 +27,7 @@ The notification contains:
 
 ```text
 drift-example-plugin/
+|-- LICENSE
 |-- build-package.ps1
 |-- tests/
 |   `-- ExamplePlugin.Tests/
@@ -117,6 +118,8 @@ Replace `ExamplePlugin` with your plugin's name in these places:
 - Change `<AssemblyName>` and keep `<Version>` synchronized with the manifest in
   the project file.
 - Change `name`, `version`, and `description` in `plugin.json`.
+- Set `license` in `plugin.json` and `<PackageLicenseExpression>` in the project
+  file to the SPDX identifier or expression for your plugin.
 - Change the project, DLL, output directory, and ZIP names in
   `build-package.ps1`.
 - Change the settings-page heading and any example-specific CSS names.
@@ -426,6 +429,7 @@ A minimal `plugin.json` is:
 {
   "name": "MyPlugin",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Sends notifications from My Service."
 }
 ```
@@ -452,8 +456,8 @@ Adapt `build-package.ps1` to your new names, then run:
 .\build-package.ps1
 ```
 
-The ZIP must contain `plugin.json`, the plugin DLL, its `.deps.json`, settings
-page, and assets. These files belong at the ZIP root, as they are in
+The ZIP must contain `plugin.json`, the plugin DLL, its `.deps.json`, `LICENSE`,
+settings page, and assets. These files belong at the ZIP root, as they are in
 `ExamplePlugin.zip`. Do not include source, `bin`, `obj`, PDB files, or
 `Drift.Core.dll`.
 
@@ -470,3 +474,8 @@ Before publishing, test:
 
 Only install plugins you trust. Plugins can use the network, read or change
 files, and open or run applications with the same Windows permissions as Drift.
+
+## License
+
+The example plugin is licensed under the [MIT License](LICENSE), so it can be
+used as the starting point for open-source or proprietary plugins.
