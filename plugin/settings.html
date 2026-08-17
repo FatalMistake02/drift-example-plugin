@@ -1,0 +1,63 @@
+<style>
+  .example-setting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .example-setting label {
+    margin: 0;
+  }
+
+  .example-setting p {
+    margin: 4px 0 0;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 12px;
+  }
+
+  .example-setting input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: #858585;
+  }
+
+  .example-setting select {
+    min-width: 170px;
+    padding: 7px 9px;
+    color: inherit;
+    background: #292929;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 6px;
+  }
+
+</style>
+
+<h2>Example Plugin</h2>
+<form id="settingsForm">
+  <div class="example-setting">
+    <div>
+      <label for="enabled">Example notifications</label>
+      <p>Turn off to stop the plugin from sending notifications.</p>
+    </div>
+    <input type="checkbox" id="enabled" name="enabled" {enabledChecked}>
+  </div>
+
+  <div class="example-setting">
+    <div>
+      <label for="themeOverride">Notification theme</label>
+      <p>Follow Drift's Home setting or override it only for this plugin.</p>
+    </div>
+    <select id="themeOverride" name="themeOverride">
+      <option value="drift" {followThemeSelected}>Follow Drift</option>
+      <option value="acrylic" {acrylicThemeSelected}>Acrylic</option>
+      <option value="dark" {darkThemeSelected}>Dark</option>
+      <option value="light" {lightThemeSelected}>Light</option>
+      <option value="purple" {purpleThemeSelected}>Purple</option>
+    </select>
+  </div>
+
+</form>

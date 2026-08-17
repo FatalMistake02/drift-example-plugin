@@ -1,0 +1,15 @@
+# .NET build and test output
+[Bb]in/
+[Oo]bj/
+TestResults/
+
+# Visual Studio and user-local state
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Generated installable output
+/package/
+/*.zip

@@ -1,0 +1,5 @@
+{
+  "name": "ExamplePlugin",
+  "version": "0.1.0",
+  "description": "Template Drift plugin that sends an example notification every 30 seconds."
+}
